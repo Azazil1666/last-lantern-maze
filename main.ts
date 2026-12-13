@@ -1,5 +1,4 @@
-// LAST LANTERN — 60 Mazes, One Thread, the King Behind You. Authored for this entry:
-// the game in game/ is a flame-child, a golden thread and the Hollow King walking it.
+// THREADKING entry — 60 mazes, the King walks your golden thread.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and

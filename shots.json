@@ -1,18 +1,1 @@
-[
-  {
-    "name": "1-cover.jpg",
-    "query": "?shot=cover&seed=7"
-  },
-  {
-    "name": "2-ember.jpg",
-    "query": "?shot=ember&seed=31"
-  },
-  {
-    "name": "3-map.jpg",
-    "query": "?shot=map&seed=7"
-  },
-  {
-    "name": "4-clear.jpg",
-    "query": "?shot=clear&seed=7"
-  }
-]
+[{"name":"1-cover.jpg","query":"?shot=cover"},{"name":"2-ember.jpg","query":"?shot=ember"},{"name":"3-map.jpg","query":"?shot=map"},{"name":"4-clear.jpg","query":"?shot=clear"}]
